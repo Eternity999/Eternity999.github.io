@@ -10,5 +10,5 @@ Disallow: /fonts/
 Disallow: /vendors/
 Disallow: /fancybox/
 
-Sitemap: http://hexo.lyh.best/sitemap.xml
-Sitemap: http://hexo.lyh.best/baidusitemap.xml
+Sitemap: https://eternity999.github.io/sitemap.xml
+Sitemap: https://eternity999.github.io/baidusitemap.xml
